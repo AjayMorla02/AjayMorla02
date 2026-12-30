@@ -8,7 +8,7 @@ I'm a **Python Full-Stack Developer** focused on building reliable backend servi
 
 My day-to-day work spans **Python, Flask, Django REST Framework, React, TypeScript, SQL, Docker, Kubernetes, and Azure**. I enjoy turning complex business workflows into clear, maintainable software—especially in financial services, healthcare, and data-driven applications.
 
-- 💼 Software Engineer at **Vzure Software Network Solutions**
+#- 💼 Software Engineer at **Vzure Software Network Solutions**
 - 🧩 Experienced with REST API design, authentication, integrations, testing, and deployment
 - ☁️ Interested in cloud engineering, distributed systems, and practical AI applications
 - 📍 Based in Hyderabad · Open to relocation
